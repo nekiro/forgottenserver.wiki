@@ -84,3 +84,11 @@ Note that when we push the branch, we should push it to our own repository (call
 `git push -u origin 7.72-spells-fix`
 
 And to reset things, `git checkout master` should get us back to things. 
+And your good to go. 
+
+### References:
+GIST history log of executed commands:
+https://gist.github.com/Znote/0a9c5ebfddd964dc26275e3d9b2670b0
+
+Samples based on pull request:
+https://github.com/nekiro/forgottenserver/pull/32
