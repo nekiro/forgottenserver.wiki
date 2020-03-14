@@ -22,10 +22,13 @@ https://github.com/otland/forgottenserver
 This will create your own fork, your own development space for the TFS repository. Like this: https://github.com/Znote/forgottenserver
 
 You can then add this repository as a remote:
+
 `git remote add nekiro https://github.com/nekiro/forgottenserver.git`
+
 In the above command, I add nekiro/forgottenserver.git into my own git environment, and I call this fork "nekiro" for easy access. 
 
 To see which remote repositories you have added: 
+
 `git remote -v`
 
 Which for me (Znote) gives this list:
@@ -47,11 +50,15 @@ otland  https://github.com/otland/forgottenserver.git (push)
 As you see, I have added lots of different forks to my git network. `origin` is my own fork (znote/forgottenserver), `nekiro` is this. I have also added `otland` as a remote so I can easy sync up my own fork with otland. 
 
 Now to get the branches available to us from Nekiro, we do:
+
 `git fetch nekiro`
+
 This works because we have previously added nekiro using the `git remote add nekiro` command. 
 
 After we know which branches are available, we can do git checkout to enter those files. 
+
 `git checkout nekiro/7.72-downgrade`
+
 And now my files are switched over from my own fork, to nekiros protocol downgraded files. 
 
 Lets say we want to do changes, and submit a pull request back to this branch?
@@ -60,7 +67,9 @@ First, do the above command, make sure we are currently in the branch with the f
 `git checkout nekiro/7.72-downgrade`
 
 Make sure we also are at the latest version
+
 `git pull nekiro 7.72-downgrade`
+
 Notice in the above command, I now have a [space] between nekiro and branch name instead of a forward slash[/]. Git is weird sometimes. 
 
 Now using these files, we want to clone them into our own branch, lets call our branch `7.72-spells-fix` because we want to let everyone know this is a patch for the 7.72 protocol, and we want to fix some spells there. 
@@ -72,9 +81,11 @@ And lets do git status to verify that all is working smoothly. And that we are o
 `git status`
 
 Do your file edits, and add them to your commit:
+
 `git add data/spells/spells.xml`
 
 Give your commit a meaningful name toward what it does:
+
 `git commit -m '7.72 Fix conjuring spell names and some rune effects.'`
 
 Now, we have our own clone of Nekiro's protocol downgraded branch (that we call 7.72-spells-fix), and we have our very own commit added to it. Its time to push it.
