@@ -74,7 +74,7 @@ Notice in the above command, I now have a [space] between nekiro and branch name
 
 Now using these files, we want to clone them into our own branch, lets call our branch `7.72-spells-fix` because we want to let everyone know this is a patch for the 7.72 protocol, and we want to fix some spells there. 
 
-`git checkout nekiro/7.72-downgrade`
+`git checkout -b 7.72-spells-fix`
 
 And lets do git status to verify that all is working smoothly. And that we are on the correct branch. 
 
